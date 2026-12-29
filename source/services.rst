@@ -96,7 +96,7 @@ To add vector tiles to QGIS create a new connection and enter the style URL and 
 NextGIS Web 
 ------------
 
-`NextGIS Web <https://nextgis.com/nextgis-web/>`_ is a server-based geoinformation system for gathering, storing, visualising and analyzing geospacial data.
+`NextGIS Web <https://nextgis.com/nextgis-web/>`_ is a server-based geoinformation system for gathering, storing, visualising and analyzing geospatial data.
 
 NextGIS Web service allows to created cached tile services based on Web Maps created in NextGIS Web.
 
